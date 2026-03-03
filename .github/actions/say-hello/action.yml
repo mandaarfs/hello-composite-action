@@ -1,0 +1,8 @@
+name: "Say Hello (Composite)"
+description: "Prints a greeting using an input name"
+runs:
+  using: "composite"
+  steps:
+    - name: Say hello
+      shell: bash
+      run: echo "Hello from a composite action!"
